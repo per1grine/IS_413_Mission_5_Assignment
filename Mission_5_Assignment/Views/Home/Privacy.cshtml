@@ -1,0 +1,35 @@
+﻿@{
+    ViewData["Title"] = "Pricing Calculator";
+}
+
+<h2>Virtual Photography Pricing Calculator</h2>
+
+<div class="calculator">
+    <div>
+        <label for="hours">Hours Needed:</label>
+        <input type="number" id="hours" min="1" />
+    </div>
+
+    <div>
+        <label>
+            <input type="checkbox" id="secondCharacter" />
+            Add a second character (+$5/hour)
+        </label>
+    </div>
+
+    <div>
+        <label for="rate">Hourly Rate:</label>
+        <input type="text" id="rate" value="$15" readonly />
+    </div>
+
+    <div>
+        <button id="calculateBtn">Calculate Total</button>
+    </div>
+
+    <div>
+        <label for="total">Total Cost:</label>
+        <input type="text" id="total" readonly />
+    </div>
+
+    <div id="error" style="color: red;"></div>
+</div>
